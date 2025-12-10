@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Quiz</title>
+    </head>
+    <body>
+        <div class="container">
+            <div id="start-screen">
+                <h1>Quiz Web Dev</h1>
+                <p>Teste seus conhecimentos em HTML, CSS e JS.</p>
+                <button class="btn btn-start" onclick="iniciarQuiz()">Começar Quiz</button>
+            </div>
+
+            <div id="quiz-screen" class="hide">
+                <h2 id="question-text">Pergunta aqui</h2>
+                <div id="answer-buttons"></div>
+            </div>
+
+            <div id="result-screen" class="hide">
+                <h2>Resultado Final</h2>
+                <p>
+                    Você acertou <span id="score">0</span> de <span id="total">0</span>!
+                </p>
+                <div id="mensagem-final"></div>
+                <br>
+                <button class="btn btn-start" onclick="location.reload()">Tentar Novamente</button>
+            </div>
+        </div>
+        <script src="script.js" defer></script>
+    </body>
+</html>
